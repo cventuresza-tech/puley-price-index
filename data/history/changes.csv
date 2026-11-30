@@ -681,3 +681,20 @@ date,app,plan,period,cc,country,currency,old_price,new_price,change_pct
 2026-11-29,gemini,200 GB,month,CI,Côte d'Ivoire,USD,2.99,29.99,903.0
 2026-11-29,gemini,200 GB,month,ML,Mali,USD,2.99,29.99,903.0
 2026-11-29,gemini,200 GB,month,UG,Uganda,USD,2.99,29.99,903.0
+2026-11-30,gemini,Google AI Ultra (30 TB),month,GH,Ghana,USD,199.99,149.99,-25.0
+2026-11-30,gemini,Google AI Ultra (30 TB),month,TD,Chad,USD,199.99,149.99,-25.0
+2026-11-30,gemini,Google AI Ultra (30 TB),month,QA,Qatar,QAR,750.0,559.99,-25.3
+2026-11-30,gemini,Google AI Ultra (30 TB),month,FM,Micronesia,USD,149.99,199.99,33.3
+2026-11-30,gemini,Google AI Ultra (30 TB),month,KY,Cayman Islands,USD,149.99,199.99,33.3
+2026-11-30,gemini,Google AI Ultra (30 TB),month,UG,Uganda,USD,149.99,199.99,33.3
+2026-11-30,gemini,Google AI Plus (2 TB),month,ML,Mali,USD,99.99,9.99,-90.0
+2026-11-30,gemini,Google AI Plus (2 TB),month,HU,Hungary,HUF,35990.0,3590.0,-90.0
+2026-11-30,gemini,Google AI Plus (2 TB),month,EG,Egypt,EGP,449.99,4499.99,900.0
+2026-11-30,gemini,Google AI Plus (2 TB),month,BW,Botswana,USD,9.99,99.99,900.9
+2026-11-30,gemini,Google AI Plus (2 TB),month,GH,Ghana,USD,9.99,99.99,900.9
+2026-11-30,gemini,Google AI Plus (2 TB),month,QA,Qatar,QAR,36.99,369.99,900.2
+2026-11-30,gemini,Google AI Plus (2 TB),month,MY,Malaysia,MYR,42.9,429.9,902.1
+2026-11-30,gemini,200 GB,month,CI,Côte d'Ivoire,USD,29.99,2.99,-90.0
+2026-11-30,gemini,200 GB,month,ML,Mali,USD,29.99,2.99,-90.0
+2026-11-30,gemini,200 GB,month,UG,Uganda,USD,29.99,2.99,-90.0
+2026-11-30,google-one,Google AI Pro (5 TB),month,SL,Sierra Leone,USD,19.99,199.99,900.5
