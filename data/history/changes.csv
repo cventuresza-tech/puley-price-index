@@ -786,3 +786,28 @@ date,app,plan,period,cc,country,currency,old_price,new_price,change_pct
 2026-12-06,gemini,Google AI Plus (2 TB),month,NL,Netherlands,EUR,99.99,9.99,-90.0
 2026-12-06,gemini,200 GB,month,SN,Senegal,USD,29.99,2.99,-90.0
 2026-12-06,gemini,200 GB,month,MY,Malaysia,MYR,11.9,119.9,907.6
+2026-12-07,gemini,Google AI Ultra (30 TB),month,XK,Kosovo,EUR,289.99,149.99,-48.3
+2026-12-07,gemini,Google AI Ultra (30 TB),month,DM,Dominica,USD,149.99,199.99,33.3
+2026-12-07,gemini,Google AI Ultra (30 TB),month,IE,Ireland,EUR,149.99,219.99,46.7
+2026-12-07,gemini,Google AI Plus (2 TB),month,MY,Malaysia,MYR,429.9,42.9,-90.0
+2026-12-07,gemini,Google AI Plus (2 TB),month,TZ,Tanzania,TZS,27000.0,269900.0,899.6
+2026-12-07,gemini,Google AI Plus (2 TB),month,XK,Kosovo,EUR,98.99,99.99,1.0
+2026-12-07,gemini,200 GB,month,TZ,Tanzania,TZS,8100.0,80900.0,898.8
+2026-12-07,gemini,100 GB,year,XK,Kosovo,EUR,19.99,21.99,10.0
+2026-12-07,x,Promote Post,month,EG,Egypt,EGP,499.99,599.99,20.0
+2026-12-07,x,Promote Post,month,CO,Colombia,COP,49900.0,39900.0,-20.0
+2026-12-07,x,Promote Post,month,TR,Turkey,TRY,499.99,599.99,20.0
+2026-12-07,x,Promote Post,month,RW,Rwanda,USD,10.0,12.0,20.0
+2026-12-07,x,Promote Post for $25,month,EG,Egypt,EGP,1299.99,1499.99,15.4
+2026-12-07,x,Promote Post for $25,month,CO,Colombia,COP,119900.0,99900.0,-16.7
+2026-12-07,x,Promote Post for $25,month,RW,Rwanda,USD,25.0,29.0,16.0
+2026-12-07,x,Promote Post for $25,month,TR,Turkey,TRY,1299.99,1499.99,15.4
+2026-12-07,google-one,Google AI Plus (2 TB),month,RU,Russia,RUB,699.0,799.0,14.3
+2026-12-07,google-one,Google AI Plus (2 TB),month,ID,Indonesia,IDR,158000.0,179000.0,13.3
+2026-12-07,google-one,Google AI Plus (2 TB),month,TR,Turkey,TRY,359.99,499.99,38.9
+2026-12-07,google-one,Google AI Plus (2 TB),month,KR,South Korea,KRW,12000.0,13000.0,8.3
+2026-12-07,google-one,Google AI Plus (2 TB),month,VN,Vietnam,VND,229000.0,259000.0,13.1
+2026-12-07,google-one,Google AI Plus (2 TB),month,IN,India,INR,749.0,950.0,26.8
+2026-12-07,google-one,Google AI Plus (2 TB),month,EG,Egypt,EGP,449.99,559.99,24.4
+2026-12-07,google-one,Google AI Plus (2 TB),year,RU,Russia,RUB,6990.0,8090.0,15.7
+2026-12-07,google-one,Google AI Plus (2 TB),year,TR,Turkey,TRY,3649.99,4999.99,37.0
