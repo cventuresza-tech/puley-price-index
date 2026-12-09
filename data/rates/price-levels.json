@@ -5,7 +5,7 @@
  ],
  "name": "Price level: PPP conversion factor (GDP) / official exchange rate, latest year with both",
  "source": "World Bank, World Development Indicators (CC BY 4.0)",
- "fetched": "2026-11-08",
+ "fetched": "2026-12-09",
  "countries": {
   "AD": {
    "ratio": 0.6807,
