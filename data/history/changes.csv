@@ -842,3 +842,107 @@ date,app,plan,period,cc,country,currency,old_price,new_price,change_pct
 2026-12-09,gemini,200 GB,month,BO,Bolivia,USD,2.99,29.99,903.0
 2026-12-09,gemini,200 GB,month,IS,Iceland,USD,3.09,30.99,902.9
 2026-12-09,gemini,200 GB,month,BE,Belgium,EUR,2.99,29.99,903.0
+2026-12-10,gemini,Google AI Ultra (30 TB),month,NR,Nauru,USD,199.99,149.99,-25.0
+2026-12-10,gemini,Google AI Ultra (30 TB),month,PW,Palau,USD,199.99,149.99,-25.0
+2026-12-10,gemini,Google AI Ultra (30 TB),month,JP,Japan,JPY,21800.0,32000.0,46.8
+2026-12-10,gemini,Google AI Ultra (30 TB),month,IS,Iceland,USD,185.99,199.99,7.5
+2026-12-10,gemini,Google AI Ultra (30 TB),month,MO,Macau,USD,149.99,199.99,33.3
+2026-12-10,gemini,Google AI Ultra (30 TB),month,VU,Vanuatu,USD,149.99,199.99,33.3
+2026-12-10,gemini,Google AI Ultra (30 TB),month,BE,Belgium,EUR,149.99,219.99,46.7
+2026-12-10,gemini,Google AI Ultra (30 TB),month,BG,Bulgaria,EUR,159.99,219.99,37.5
+2026-12-10,gemini,Google AI Ultra (30 TB),month,HR,Croatia,EUR,159.99,229.99,43.8
+2026-12-10,gemini,Google AI Ultra (30 TB),month,ME,Montenegro,EUR,149.99,249.99,66.7
+2026-12-10,gemini,Google AI Plus (2 TB),month,ME,Montenegro,EUR,99.99,9.99,-90.0
+2026-12-10,gemini,200 GB,month,VN,Vietnam,VND,689000.0,69000.0,-90.0
+2026-12-10,gemini,200 GB,month,BO,Bolivia,USD,29.99,2.99,-90.0
+2026-12-10,gemini,200 GB,month,IS,Iceland,USD,30.99,3.09,-90.0
+2026-12-10,gemini,200 GB,month,BE,Belgium,EUR,29.99,2.99,-90.0
+2026-12-10,gemini,200 GB,month,CI,Côte d'Ivoire,USD,2.99,29.99,903.0
+2026-12-10,gemini,200 GB,month,PW,Palau,USD,2.99,29.99,903.0
+2026-12-10,hbo-max,Standard,month,TR,Turkey,TRY,229.9,259.9,13.0
+2026-12-10,hbo-max,Standard,month,AR,Argentina,USD,5.99,7.99,33.4
+2026-12-10,hbo-max,Standard,month,BO,Bolivia,USD,7.99,8.99,12.5
+2026-12-10,hbo-max,Standard,month,PY,Paraguay,USD,7.99,8.99,12.5
+2026-12-10,hbo-max,Standard,month,VE,Venezuela,USD,7.99,8.99,12.5
+2026-12-10,hbo-max,Standard,month,CO,Colombia,COP,29900.0,34900.0,16.7
+2026-12-10,hbo-max,Standard,month,EC,Ecuador,USD,8.29,9.99,20.5
+2026-12-10,hbo-max,Standard,month,CL,Chile,CLP,9590.0,10990.0,14.6
+2026-12-10,hbo-max,Standard,month,HK,Hong Kong,HKD,78.0,86.0,10.3
+2026-12-10,hbo-max,Standard,month,AU,Australia,AUD,15.99,16.99,6.3
+2026-12-10,hbo-max,Standard,month,LT,Lithuania,EUR,9.99,10.99,10.0
+2026-12-10,hbo-max,Standard,month,GR,Greece,EUR,10.99,11.99,9.1
+2026-12-10,hbo-max,Standard,month,PE,Peru,PEN,40.9,46.9,14.7
+2026-12-10,hbo-max,Standard,month,MX,Mexico,MXN,239.0,269.0,12.6
+2026-12-10,hbo-max,Standard,month,UY,Uruguay,USD,12.99,14.99,15.4
+2026-12-10,hbo-max,Standard,month,IS,Iceland,USD,14.9,16.99,14.0
+2026-12-10,hbo-max,Premium,month,TR,Turkey,TRY,299.9,349.9,16.7
+2026-12-10,hbo-max,Premium,month,TW,Taiwan,TWD,299.0,330.0,10.4
+2026-12-10,hbo-max,Premium,month,HK,Hong Kong,HKD,98.0,108.0,10.2
+2026-12-10,hbo-max,Premium,month,LT,Lithuania,EUR,11.99,13.99,16.7
+2026-12-10,hbo-max,Premium,month,AU,Australia,AUD,21.99,23.99,9.1
+2026-12-10,hbo-max,Premium,month,SG,Singapore,SGD,18.98,21.98,15.8
+2026-12-10,hbo-max,Premium,month,GR,Greece,EUR,15.99,17.99,12.5
+2026-12-10,hbo-max,Premium,month,IS,Iceland,USD,21.9,23.99,9.5
+2026-12-10,hbo-max,Basic with ads Monthly,month,AR,Argentina,USD,4.49,5.99,33.4
+2026-12-10,hbo-max,Basic with ads Monthly,month,BO,Bolivia,USD,5.99,6.99,16.7
+2026-12-10,hbo-max,Basic with ads Monthly,month,PY,Paraguay,USD,5.99,6.99,16.7
+2026-12-10,hbo-max,Basic with ads Monthly,month,VE,Venezuela,USD,5.99,6.99,16.7
+2026-12-10,hbo-max,Basic with ads Monthly,month,CO,Colombia,COP,22900.0,26900.0,17.5
+2026-12-10,hbo-max,Basic with ads Monthly,month,EC,Ecuador,USD,6.99,7.99,14.3
+2026-12-10,hbo-max,Basic with ads Monthly,month,CL,Chile,CLP,7190.0,8490.0,18.1
+2026-12-10,hbo-max,Basic with ads Monthly,month,PE,Peru,PEN,26.9,30.9,14.9
+2026-12-10,hbo-max,Basic with ads Monthly,month,MX,Mexico,MXN,149.0,179.0,20.1
+2026-12-10,hbo-max,Basic with ads Monthly,month,UY,Uruguay,USD,9.99,11.99,20.0
+2026-12-10,hbo-max,Premium & Sports,month,LT,Lithuania,EUR,14.99,16.99,13.3
+2026-12-10,hbo-max,Premium & Sports,month,GR,Greece,EUR,18.99,20.99,10.5
+2026-12-10,hbo-max,Premium & Sports,month,IS,Iceland,USD,27.49,29.49,7.3
+2026-12-10,hbo-max,Platinum Monthly,month,AR,Argentina,USD,6.99,9.99,42.9
+2026-12-10,hbo-max,Platinum Monthly,month,PY,Paraguay,USD,9.99,10.99,10.0
+2026-12-10,hbo-max,Platinum Monthly,month,VE,Venezuela,USD,9.99,10.99,10.0
+2026-12-10,hbo-max,Platinum Monthly,month,BO,Bolivia,USD,9.99,11.49,15.0
+2026-12-10,hbo-max,Platinum Monthly,month,EC,Ecuador,USD,9.99,11.99,20.0
+2026-12-10,hbo-max,Platinum Monthly,month,CL,Chile,CLP,11990.0,13990.0,16.7
+2026-12-10,hbo-max,Platinum Monthly,month,CO,Colombia,COP,40900.0,47900.0,17.1
+2026-12-10,hbo-max,Platinum Monthly,month,MX,Mexico,MXN,299.0,339.0,13.4
+2026-12-10,hbo-max,Platinum Monthly,month,PE,Peru,PEN,52.9,60.9,15.1
+2026-12-10,hbo-max,Platinum Monthly,month,UY,Uruguay,USD,15.99,18.99,18.8
+2026-12-10,hbo-max,Platino & TNT Sports,month,CL,Chile,CLP,26900.0,28900.0,7.4
+2026-12-10,hbo-max,Standard Yearly,year,TR,Turkey,TRY,2299.0,2599.99,13.1
+2026-12-10,hbo-max,Standard Yearly,year,AR,Argentina,USD,48.99,66.99,36.7
+2026-12-10,hbo-max,Standard Yearly,year,EC,Ecuador,USD,49.9,71.9,44.1
+2026-12-10,hbo-max,Standard Yearly,year,VE,Venezuela,USD,65.9,74.9,13.7
+2026-12-10,hbo-max,Standard Yearly,year,BO,Bolivia,USD,65.9,75.9,15.2
+2026-12-10,hbo-max,Standard Yearly,year,PY,Paraguay,USD,65.9,79.9,21.2
+2026-12-10,hbo-max,Standard Yearly,year,CO,Colombia,COP,284900.0,309900.0,8.8
+2026-12-10,hbo-max,Standard Yearly,year,CL,Chile,CLP,85990.0,98990.0,15.1
+2026-12-10,hbo-max,Standard Yearly,year,HK,Hong Kong,HKD,780.0,860.0,10.3
+2026-12-10,hbo-max,Standard Yearly,year,AU,Australia,AUD,159.99,169.99,6.3
+2026-12-10,hbo-max,Standard Yearly,year,LT,Lithuania,EUR,99.9,109.0,9.1
+2026-12-10,hbo-max,Standard Yearly,year,MX,Mexico,MXN,2149.0,2349.0,9.3
+2026-12-10,hbo-max,Standard Yearly,year,PE,Peru,PEN,319.9,419.9,31.3
+2026-12-10,hbo-max,Standard Yearly,year,UY,Uruguay,USD,95.99,124.99,30.2
+2026-12-10,hbo-max,Standard Yearly,year,IS,Iceland,USD,148.99,169.0,13.4
+2026-12-10,hbo-max,Premium,year,TR,Turkey,TRY,2999.0,3549.99,18.4
+2026-12-10,hbo-max,Premium,year,HK,Hong Kong,HKD,980.0,1080.0,10.2
+2026-12-10,hbo-max,Premium,year,LT,Lithuania,EUR,119.0,139.0,16.8
+2026-12-10,hbo-max,Premium,year,SG,Singapore,SGD,169.98,199.0,17.1
+2026-12-10,hbo-max,Premium,year,AU,Australia,AUD,219.99,239.99,9.1
+2026-12-10,hbo-max,Premium,year,IS,Iceland,USD,219.0,239.0,9.1
+2026-12-10,hbo-max,Platinum Yearly,year,EC,Ecuador,USD,59.9,83.9,40.1
+2026-12-10,hbo-max,Platinum Yearly,year,AR,Argentina,USD,58.99,83.99,42.4
+2026-12-10,hbo-max,Platinum Yearly,year,BO,Bolivia,USD,79.9,89.9,12.5
+2026-12-10,hbo-max,Platinum Yearly,year,VE,Venezuela,USD,79.9,89.9,12.5
+2026-12-10,hbo-max,Platinum Yearly,year,PY,Paraguay,USD,79.9,99.9,25.0
+2026-12-10,hbo-max,Platinum Yearly,year,CO,Colombia,COP,369900.0,429900.0,16.2
+2026-12-10,hbo-max,Platinum Yearly,year,MX,Mexico,MXN,2849.0,3049.0,7.0
+2026-12-10,hbo-max,Platinum Yearly,year,UY,Uruguay,USD,119.99,154.99,29.2
+2026-12-10,hbo-max,Platinum Yearly,year,PE,Peru,PEN,429.9,549.9,27.9
+2026-12-10,hbo-max,Basic with ads Yearly,year,AR,Argentina,USD,36.99,49.99,35.1
+2026-12-10,hbo-max,Basic with ads Yearly,year,BO,Bolivia,USD,49.9,58.9,18.0
+2026-12-10,hbo-max,Basic with ads Yearly,year,EC,Ecuador,USD,39.9,59.9,50.1
+2026-12-10,hbo-max,Basic with ads Yearly,year,VE,Venezuela,USD,49.9,59.9,20.0
+2026-12-10,hbo-max,Basic with ads Yearly,year,PY,Paraguay,USD,49.9,62.9,26.1
+2026-12-10,hbo-max,Basic with ads Yearly,year,CO,Colombia,COP,224900.0,239900.0,6.7
+2026-12-10,hbo-max,Basic with ads Yearly,year,PE,Peru,PEN,214.9,274.9,27.9
+2026-12-10,hbo-max,Basic with ads Yearly,year,MX,Mexico,MXN,1429.0,1599.0,11.9
+2026-12-10,hbo-max,Basic with ads Yearly,year,UY,Uruguay,USD,71.99,95.99,33.3
