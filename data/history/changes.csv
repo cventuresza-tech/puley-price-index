@@ -946,3 +946,14 @@ date,app,plan,period,cc,country,currency,old_price,new_price,change_pct
 2026-12-10,hbo-max,Basic with ads Yearly,year,PE,Peru,PEN,214.9,274.9,27.9
 2026-12-10,hbo-max,Basic with ads Yearly,year,MX,Mexico,MXN,1429.0,1599.0,11.9
 2026-12-10,hbo-max,Basic with ads Yearly,year,UY,Uruguay,USD,71.99,95.99,33.3
+2026-12-11,gemini,Google AI Ultra (30 TB),month,SL,Sierra Leone,USD,199.99,149.99,-25.0
+2026-12-11,gemini,Google AI Ultra (30 TB),month,IS,Iceland,USD,199.99,185.99,-7.0
+2026-12-11,gemini,Google AI Ultra (30 TB),month,NR,Nauru,USD,149.99,199.99,33.3
+2026-12-11,gemini,Google AI Ultra (30 TB),month,PW,Palau,USD,149.99,199.99,33.3
+2026-12-11,gemini,Google AI Plus (2 TB),month,CM,Cameroon,USD,9.99,99.99,900.9
+2026-12-11,gemini,Google AI Plus (2 TB),month,LB,Lebanon,USD,9.99,99.99,900.9
+2026-12-11,gemini,Google AI Plus (2 TB),month,SV,El Salvador,USD,9.99,99.99,900.9
+2026-12-11,gemini,Google AI Plus (2 TB),month,PK,Pakistan,PKR,2800.0,27900.0,896.4
+2026-12-11,gemini,200 GB,month,CI,Côte d'Ivoire,USD,29.99,2.99,-90.0
+2026-12-11,gemini,200 GB,month,PW,Palau,USD,29.99,2.99,-90.0
+2026-12-11,gemini,200 GB,month,IS,Iceland,USD,3.09,30.99,902.9
