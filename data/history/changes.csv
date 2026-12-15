@@ -1002,3 +1002,12 @@ date,app,plan,period,cc,country,currency,old_price,new_price,change_pct
 2026-12-14,gemini,Google AI Plus (2 TB),month,XK,Kosovo,EUR,99.99,98.99,-1.0
 2026-12-14,gemini,200 GB,month,CY,Cyprus,EUR,29.99,2.99,-90.0
 2026-12-14,gemini,100 GB,year,XK,Kosovo,EUR,21.99,19.99,-9.1
+2026-12-15,gemini,Google AI Ultra (30 TB),month,BN,Brunei,USD,199.99,149.99,-25.0
+2026-12-15,gemini,Google AI Ultra (30 TB),month,MK,North Macedonia,USD,199.99,149.99,-25.0
+2026-12-15,gemini,Google AI Ultra (30 TB),month,MW,Malawi,USD,199.99,149.99,-25.0
+2026-12-15,gemini,Google AI Ultra (30 TB),month,AT,Austria,EUR,219.99,149.99,-31.8
+2026-12-15,gemini,Google AI Ultra (30 TB),month,LU,Luxembourg,EUR,209.99,149.99,-28.6
+2026-12-15,gemini,Google AI Ultra (30 TB),month,QA,Qatar,QAR,559.99,750.0,33.9
+2026-12-15,gemini,Google AI Ultra (30 TB),month,SK,Slovakia,EUR,149.99,219.99,46.7
+2026-12-15,gemini,Google AI Plus (2 TB),month,QA,Qatar,QAR,369.99,36.99,-90.0
+2026-12-15,gemini,Google AI Plus (2 TB),month,MK,North Macedonia,USD,9.99,99.99,900.9
