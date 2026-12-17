@@ -1025,3 +1025,73 @@ date,app,plan,period,cc,country,currency,old_price,new_price,change_pct
 2026-12-16,gemini,200 GB,month,KE,Kenya,USD,2.99,29.99,903.0
 2026-12-16,gemini,200 GB,month,MV,Maldives,USD,2.99,29.99,903.0
 2026-12-16,gemini,200 GB,month,PT,Portugal,EUR,2.99,29.99,903.0
+2026-12-17,gemini,Google AI Ultra (30 TB),month,DM,Dominica,USD,149.99,199.99,33.3
+2026-12-17,gemini,Google AI Plus (2 TB),month,MV,Maldives,USD,99.99,9.99,-90.0
+2026-12-17,gemini,Google AI Plus (2 TB),month,PT,Portugal,EUR,99.99,9.99,-90.0
+2026-12-17,gemini,Google AI Plus (2 TB),month,BH,Bahrain,USD,9.99,99.99,900.9
+2026-12-17,gemini,Google AI Plus (2 TB),month,MZ,Mozambique,USD,9.99,99.99,900.9
+2026-12-17,gemini,Google AI Plus (2 TB),month,QA,Qatar,QAR,36.99,369.99,900.2
+2026-12-17,gemini,200 GB,month,MY,Malaysia,MYR,119.9,11.9,-90.1
+2026-12-17,gemini,200 GB,month,KE,Kenya,USD,29.99,2.99,-90.0
+2026-12-17,gemini,200 GB,month,MV,Maldives,USD,29.99,2.99,-90.0
+2026-12-17,gemini,200 GB,month,PT,Portugal,EUR,29.99,2.99,-90.0
+2026-12-17,gemini,200 GB,month,MZ,Mozambique,USD,2.99,29.99,903.0
+2026-12-17,hbo-max,Standard,month,GT,Guatemala,USD,7.99,8.99,12.5
+2026-12-17,hbo-max,Standard,month,HN,Honduras,USD,7.99,8.99,12.5
+2026-12-17,hbo-max,Standard,month,SV,El Salvador,USD,7.99,8.99,12.5
+2026-12-17,hbo-max,Standard,month,BR,Brazil,BRL,44.9,51.9,15.6
+2026-12-17,hbo-max,Standard,month,AG,Antigua and Barbuda,USD,7.99,9.99,25.0
+2026-12-17,hbo-max,Standard,month,AI,Anguilla,USD,7.99,9.99,25.0
+2026-12-17,hbo-max,Standard,month,BB,Barbados,USD,7.99,9.99,25.0
+2026-12-17,hbo-max,Standard,month,BS,Bahamas,USD,7.99,9.99,25.0
+2026-12-17,hbo-max,Standard,month,PA,Panama,USD,8.29,9.99,20.5
+2026-12-17,hbo-max,Standard,month,TT,Trinidad and Tobago,USD,7.99,9.99,25.0
+2026-12-17,hbo-max,Basic with ads Monthly,month,BR,Brazil,BRL,29.9,36.9,23.4
+2026-12-17,hbo-max,Basic with ads Monthly,month,GT,Guatemala,USD,5.99,6.49,8.3
+2026-12-17,hbo-max,Basic with ads Monthly,month,HN,Honduras,USD,5.99,6.99,16.7
+2026-12-17,hbo-max,Basic with ads Monthly,month,SV,El Salvador,USD,5.99,6.99,16.7
+2026-12-17,hbo-max,Basic with ads Monthly,month,PA,Panama,USD,6.99,7.49,7.2
+2026-12-17,hbo-max,Basic with ads Monthly,month,AG,Antigua and Barbuda,USD,5.99,7.99,33.4
+2026-12-17,hbo-max,Basic with ads Monthly,month,AI,Anguilla,USD,5.99,7.99,33.4
+2026-12-17,hbo-max,Basic with ads Monthly,month,BB,Barbados,USD,5.99,7.99,33.4
+2026-12-17,hbo-max,Basic with ads Monthly,month,BS,Bahamas,USD,5.99,7.99,33.4
+2026-12-17,hbo-max,Basic with ads Monthly,month,TT,Trinidad and Tobago,USD,5.99,7.99,33.4
+2026-12-17,hbo-max,Platinum Monthly,month,HN,Honduras,USD,9.99,10.99,10.0
+2026-12-17,hbo-max,Platinum Monthly,month,BR,Brazil,BRL,55.9,66.9,19.7
+2026-12-17,hbo-max,Platinum Monthly,month,AG,Antigua and Barbuda,USD,9.99,11.99,20.0
+2026-12-17,hbo-max,Platinum Monthly,month,AI,Anguilla,USD,9.99,11.99,20.0
+2026-12-17,hbo-max,Platinum Monthly,month,BB,Barbados,USD,9.99,11.99,20.0
+2026-12-17,hbo-max,Platinum Monthly,month,BS,Bahamas,USD,9.99,11.99,20.0
+2026-12-17,hbo-max,Platinum Monthly,month,GT,Guatemala,USD,9.99,11.99,20.0
+2026-12-17,hbo-max,Platinum Monthly,month,PA,Panama,USD,9.99,11.99,20.0
+2026-12-17,hbo-max,Platinum Monthly,month,SV,El Salvador,USD,9.99,11.99,20.0
+2026-12-17,hbo-max,Platinum Monthly,month,TT,Trinidad and Tobago,USD,9.99,11.99,20.0
+2026-12-17,hbo-max,Standard Yearly,year,PA,Panama,USD,49.9,71.99,44.3
+2026-12-17,hbo-max,Standard Yearly,year,DO,Dominican Republic,USD,65.9,72.9,10.6
+2026-12-17,hbo-max,Standard Yearly,year,SV,El Salvador,USD,65.9,73.99,12.3
+2026-12-17,hbo-max,Standard Yearly,year,BR,Brazil,BRL,419.9,459.9,9.5
+2026-12-17,hbo-max,Standard Yearly,year,BB,Barbados,USD,65.9,79.9,21.2
+2026-12-17,hbo-max,Standard Yearly,year,TT,Trinidad and Tobago,USD,65.9,79.9,21.2
+2026-12-17,hbo-max,Standard Yearly,year,GT,Guatemala,USD,65.9,79.99,21.4
+2026-12-17,hbo-max,Standard Yearly,year,HN,Honduras,USD,65.9,79.99,21.4
+2026-12-17,hbo-max,Standard Yearly,year,AG,Antigua and Barbuda,USD,65.9,80.99,22.9
+2026-12-17,hbo-max,Standard Yearly,year,BS,Bahamas,USD,65.9,80.99,22.9
+2026-12-17,hbo-max,Basic with ads Yearly,year,PA,Panama,USD,39.9,53.99,35.3
+2026-12-17,hbo-max,Basic with ads Yearly,year,DO,Dominican Republic,USD,49.9,54.9,10.0
+2026-12-17,hbo-max,Basic with ads Yearly,year,GT,Guatemala,USD,49.9,57.99,16.2
+2026-12-17,hbo-max,Basic with ads Yearly,year,BR,Brazil,BRL,274.9,334.9,21.8
+2026-12-17,hbo-max,Basic with ads Yearly,year,SV,El Salvador,USD,49.9,58.99,18.2
+2026-12-17,hbo-max,Basic with ads Yearly,year,HN,Honduras,USD,49.9,62.99,26.2
+2026-12-17,hbo-max,Basic with ads Yearly,year,BB,Barbados,USD,49.9,64.9,30.1
+2026-12-17,hbo-max,Basic with ads Yearly,year,TT,Trinidad and Tobago,USD,49.9,64.9,30.1
+2026-12-17,hbo-max,Platinum Yearly,year,PA,Panama,USD,59.9,83.99,40.2
+2026-12-17,hbo-max,Platinum Yearly,year,DO,Dominican Republic,USD,79.9,89.9,12.5
+2026-12-17,hbo-max,Platinum Yearly,year,BB,Barbados,USD,79.9,94.9,18.8
+2026-12-17,hbo-max,Platinum Yearly,year,AG,Antigua and Barbuda,USD,79.9,95.99,20.1
+2026-12-17,hbo-max,Platinum Yearly,year,AI,Anguilla,USD,79.9,95.99,20.1
+2026-12-17,hbo-max,Platinum Yearly,year,BS,Bahamas,USD,79.9,95.99,20.1
+2026-12-17,hbo-max,Platinum Yearly,year,TT,Trinidad and Tobago,USD,79.9,99.9,25.0
+2026-12-17,hbo-max,Platinum Yearly,year,HN,Honduras,USD,79.9,99.99,25.1
+2026-12-17,hbo-max,Platinum Yearly,year,SV,El Salvador,USD,79.9,99.99,25.1
+2026-12-17,hbo-max,Platinum Yearly,year,BR,Brazil,BRL,539.9,599.9,11.1
+2026-12-17,hbo-max,Platinum Yearly,year,GT,Guatemala,USD,79.9,104.99,31.4
