@@ -1095,3 +1095,8 @@ date,app,plan,period,cc,country,currency,old_price,new_price,change_pct
 2026-12-17,hbo-max,Platinum Yearly,year,SV,El Salvador,USD,79.9,99.99,25.1
 2026-12-17,hbo-max,Platinum Yearly,year,BR,Brazil,BRL,539.9,599.9,11.1
 2026-12-17,hbo-max,Platinum Yearly,year,GT,Guatemala,USD,79.9,104.99,31.4
+2026-12-18,gemini,Google AI Plus (2 TB),month,BH,Bahrain,USD,99.99,9.99,-90.0
+2026-12-18,gemini,Google AI Plus (2 TB),month,QA,Qatar,QAR,369.99,36.99,-90.0
+2026-12-18,gemini,Google AI Plus (2 TB),month,GB,United Kingdom,GBP,79.99,7.99,-90.0
+2026-12-18,gemini,200 GB,month,BO,Bolivia,USD,2.99,29.99,903.0
+2026-12-18,gemini,200 GB,month,BE,Belgium,EUR,2.99,29.99,903.0
