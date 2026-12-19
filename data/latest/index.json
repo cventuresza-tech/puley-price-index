@@ -1,29 +1,29 @@
 {
  "name": "Puley Price Index",
  "url": "https://puley.com/prices",
- "updated": "2026-12-18",
- "fx_date": "2026-12-18",
- "built": "2026-12-18T03:04:47Z",
+ "updated": "2026-12-19",
+ "fx_date": "2026-12-19",
+ "built": "2026-12-19T03:04:47Z",
  "stores": 174,
  "apps": [
   {
    "app": "chatgpt",
    "name": "ChatGPT",
    "category": "AI assistants",
-   "collected": "2026-12-18",
+   "collected": "2026-12-19",
    "sold_in": 168,
    "plans": 6,
    "headline": {
     "key": "chatgpt-plus",
     "name": "ChatGPT Plus",
     "period": "month",
-    "stores": 167,
+    "stores": 166,
     "stats": {
      "us": 19.99,
      "min": 15.57,
-     "max": 28.9,
+     "max": 28.78,
      "median": 19.99,
-     "spread": 1.86,
+     "spread": 1.85,
      "cheapest": [
       {
        "cc": "PH",
@@ -33,49 +33,49 @@
       {
        "cc": "CA",
        "country": "Canada",
-       "usd": 17.31
+       "usd": 17.32
       },
       {
        "cc": "BR",
        "country": "Brazil",
-       "usd": 17.44
+       "usd": 17.62
       },
       {
        "cc": "PK",
        "country": "Pakistan",
-       "usd": 17.72
+       "usd": 17.7
       },
       {
        "cc": "TZ",
        "country": "Tanzania",
-       "usd": 18.18
+       "usd": 18.17
       }
      ],
      "priciest": [
       {
        "cc": "CO",
        "country": "Colombia",
-       "usd": 28.9
+       "usd": 28.78
       },
       {
        "cc": "HU",
        "country": "Hungary",
-       "usd": 26.34
+       "usd": 26.3
       },
       {
        "cc": "DK",
        "country": "Denmark",
-       "usd": 25.65
+       "usd": 25.62
       },
       {
        "cc": "GB",
        "country": "United Kingdom",
-       "usd": 25.55
+       "usd": 25.54
       },
       {
        "cc": "NO",
        "country": "Norway",
-       "usd": 24.82
+       "usd": 24.92
       }
      ]
     }
@@ -85,7 +85,7 @@
    "app": "claude",
    "name": "Claude",
    "category": "AI assistants",
-   "collected": "2026-12-18",
+   "collected": "2026-12-19",
    "sold_in": 163,
    "plans": 4,
    "headline": {
@@ -95,30 +95,30 @@
     "stores": 163,
     "stats": {
      "us": 20.0,
-     "min": 17.72,
-     "max": 28.9,
-     "median": 20.01,
+     "min": 17.7,
+     "max": 28.78,
+     "median": 20.0,
      "spread": 1.63,
      "cheapest": [
       {
        "cc": "PK",
        "country": "Pakistan",
-       "usd": 17.72
+       "usd": 17.7
       },
       {
        "cc": "EG",
        "country": "Egypt",
-       "usd": 18.46
+       "usd": 18.47
       },
       {
        "cc": "JP",
        "country": "Japan",
-       "usd": 18.57
+       "usd": 18.55
       },
       {
        "cc": "ID",
        "country": "Indonesia",
-       "usd": 18.91
+       "usd": 18.93
       },
       {
        "cc": "QA",
@@ -130,27 +130,27 @@
       {
        "cc": "CO",
        "country": "Colombia",
-       "usd": 28.9
+       "usd": 28.78
       },
       {
        "cc": "HU",
        "country": "Hungary",
-       "usd": 26.34
+       "usd": 26.3
       },
       {
        "cc": "PE",
        "country": "Peru",
-       "usd": 25.91
+       "usd": 25.88
       },
       {
        "cc": "KZ",
        "country": "Kazakhstan",
-       "usd": 25.86
+       "usd": 25.87
       },
       {
        "cc": "DK",
        "country": "Denmark",
-       "usd": 25.65
+       "usd": 25.62
       }
      ]
     }
@@ -160,7 +160,7 @@
    "app": "gemini",
    "name": "Google Gemini",
    "category": "AI assistants",
-   "collected": "2026-12-18",
+   "collected": "2026-12-19",
    "sold_in": 169,
    "plans": 15,
    "headline": {
@@ -170,62 +170,62 @@
     "stores": 169,
     "stats": {
      "us": 19.99,
-     "min": 16.92,
-     "max": 25.82,
+     "min": 17.09,
+     "max": 25.92,
      "median": 19.99,
-     "spread": 1.53,
+     "spread": 1.52,
      "cheapest": [
       {
        "cc": "BR",
        "country": "Brazil",
-       "usd": 16.92
+       "usd": 17.09
       },
       {
        "cc": "JP",
        "country": "Japan",
-       "usd": 17.95
+       "usd": 17.93
       },
       {
        "cc": "TZ",
        "country": "Tanzania",
-       "usd": 18.22
+       "usd": 18.21
       },
       {
        "cc": "CA",
        "country": "Canada",
-       "usd": 18.69
+       "usd": 18.71
       },
       {
        "cc": "VN",
        "country": "Vietnam",
-       "usd": 18.76
+       "usd": 18.79
       }
      ],
      "priciest": [
       {
        "cc": "NO",
        "country": "Norway",
-       "usd": 25.82
+       "usd": 25.92
       },
       {
        "cc": "HU",
        "country": "Hungary",
-       "usd": 25.75
+       "usd": 25.71
       },
       {
        "cc": "XK",
        "country": "Kosovo",
-       "usd": 24.63
+       "usd": 24.58
       },
       {
        "cc": "HR",
        "country": "Croatia",
-       "usd": 24.63
+       "usd": 24.58
       },
       {
        "cc": "GR",
        "country": "Greece",
-       "usd": 24.63
+       "usd": 24.58
       }
      ]
     }
@@ -235,7 +235,7 @@
    "app": "perplexity",
    "name": "Perplexity",
    "category": "AI assistants",
-   "collected": "2026-12-18",
+   "collected": "2026-12-19",
    "sold_in": 173,
    "plans": 3,
    "headline": {
@@ -245,30 +245,30 @@
     "stores": 164,
     "stats": {
      "us": 20.0,
-     "min": 17.32,
-     "max": 28.9,
+     "min": 17.33,
+     "max": 28.78,
      "median": 20.0,
-     "spread": 1.67,
+     "spread": 1.66,
      "cheapest": [
       {
        "cc": "CA",
        "country": "Canada",
-       "usd": 17.32
+       "usd": 17.33
       },
       {
        "cc": "PK",
        "country": "Pakistan",
-       "usd": 17.72
+       "usd": 17.7
       },
       {
        "cc": "EG",
        "country": "Egypt",
-       "usd": 18.46
+       "usd": 18.47
       },
       {
        "cc": "JP",
        "country": "Japan",
-       "usd": 18.57
+       "usd": 18.55
       },
       {
        "cc": "HK",
@@ -280,17 +280,17 @@
       {
        "cc": "CO",
        "country": "Colombia",
-       "usd": 28.9
+       "usd": 28.78
       },
       {
        "cc": "HU",
        "country": "Hungary",
-       "usd": 26.34
+       "usd": 26.3
       },
       {
        "cc": "DK",
        "country": "Denmark",
-       "usd": 25.65
+       "usd": 25.62
       },
       {
        "cc": "GB",
@@ -310,17 +310,17 @@
    "app": "grok",
    "name": "Grok",
    "category": "AI assistants",
-   "collected": "2026-12-18",
+   "collected": "2026-12-19",
    "sold_in": 160,
    "plans": 7,
    "headline": {
     "key": "supergrok",
     "name": "SuperGrok",
     "period": "month",
-    "stores": 155,
+    "stores": 154,
     "stats": {
      "us": 30.0,
-     "min": 25.3,
+     "min": 25.29,
      "max": 40.0,
      "median": 30.0,
      "spread": 1.58,
@@ -328,22 +328,22 @@
       {
        "cc": "TR",
        "country": "Turkey",
-       "usd": 25.3
+       "usd": 25.29
       },
       {
        "cc": "BR",
        "country": "Brazil",
-       "usd": 26.17
+       "usd": 26.43
       },
       {
        "cc": "NZ",
        "country": "New Zealand",
-       "usd": 26.71
+       "usd": 26.78
       },
       {
        "cc": "ID",
        "country": "Indonesia",
-       "usd": 27.04
+       "usd": 27.07
       },
       {
        "cc": "QA",
@@ -385,7 +385,7 @@
    "app": "copilot",
    "name": "Microsoft Copilot",
    "category": "AI assistants",
-   "collected": "2026-12-18",
+   "collected": "2026-12-19",
    "sold_in": 169,
    "plans": 7,
    "headline": {
@@ -395,15 +395,15 @@
     "stores": 165,
     "stats": {
      "us": 19.99,
-     "min": 12.26,
-     "max": 25.82,
+     "min": 12.23,
+     "max": 25.92,
      "median": 19.99,
-     "spread": 2.11,
+     "spread": 2.12,
      "cheapest": [
       {
        "cc": "NG",
        "country": "Nigeria",
-       "usd": 12.26
+       "usd": 12.23
       },
       {
        "cc": "EG",
@@ -418,39 +418,39 @@
       {
        "cc": "PH",
        "country": "Philippines",
-       "usd": 16.98
+       "usd": 16.99
       },
       {
        "cc": "ID",
        "country": "Indonesia",
-       "usd": 17.88
+       "usd": 17.9
       }
      ],
      "priciest": [
       {
        "cc": "NO",
        "country": "Norway",
-       "usd": 25.82
+       "usd": 25.92
       },
       {
        "cc": "HU",
        "country": "Hungary",
-       "usd": 25.75
+       "usd": 25.71
       },
       {
        "cc": "HR",
        "country": "Croatia",
-       "usd": 24.64
+       "usd": 24.59
       },
       {
        "cc": "GR",
        "country": "Greece",
-       "usd": 24.64
+       "usd": 24.59
       },
       {
        "cc": "FI",
        "country": "Finland",
-       "usd": 24.64
+       "usd": 24.59
       }
      ]
     }
@@ -460,7 +460,7 @@
    "app": "le-chat",
    "name": "Le Chat (Vibe by Mistral)",
    "category": "AI assistants",
-   "collected": "2026-12-18",
+   "collected": "2026-12-19",
    "sold_in": 174,
    "plans": 2,
    "headline": {
@@ -471,7 +471,7 @@
     "stats": {
      "us": 14.99,
      "min": 12.45,
-     "max": 20.48,
+     "max": 20.45,
      "median": 14.99,
      "spread": 1.64,
      "cheapest": [
@@ -483,7 +483,7 @@
       {
        "cc": "ID",
        "country": "Indonesia",
-       "usd": 13.49
+       "usd": 13.51
       },
       {
        "cc": "TR",
@@ -498,34 +498,34 @@
       {
        "cc": "CA",
        "country": "Canada",
-       "usd": 13.85
+       "usd": 13.86
       }
      ],
      "priciest": [
       {
        "cc": "HU",
        "country": "Hungary",
-       "usd": 20.48
+       "usd": 20.45
       },
       {
        "cc": "CO",
        "country": "Colombia",
-       "usd": 20.22
+       "usd": 20.14
       },
       {
        "cc": "PE",
        "country": "Peru",
-       "usd": 20.14
+       "usd": 20.12
       },
       {
        "cc": "NO",
        "country": "Norway",
-       "usd": 19.84
+       "usd": 19.92
       },
       {
-       "cc": "XK",
-       "country": "Kosovo",
-       "usd": 19.27
+       "cc": "PL",
+       "country": "Poland",
+       "usd": 19.29
       }
      ]
     }
@@ -535,7 +535,7 @@
    "app": "character-ai",
    "name": "Character.AI",
    "category": "AI assistants",
-   "collected": "2026-12-18",
+   "collected": "2026-12-19",
    "sold_in": 172,
    "plans": 2,
    "headline": {
@@ -546,9 +546,9 @@
     "stats": {
      "us": 9.99,
      "min": 5.54,
-     "max": 17.33,
+     "max": 17.26,
      "median": 9.99,
-     "spread": 3.13,
+     "spread": 3.12,
      "cheapest": [
       {
        "cc": "EG",
@@ -558,7 +558,7 @@
       {
        "cc": "PH",
        "country": "Philippines",
-       "usd": 7.77
+       "usd": 7.78
       },
       {
        "cc": "TZ",
@@ -568,7 +568,7 @@
       {
        "cc": "BR",
        "country": "Brazil",
-       "usd": 8.71
+       "usd": 8.8
       },
       {
        "cc": "CA",
@@ -580,17 +580,17 @@
       {
        "cc": "CO",
        "country": "Colombia",
-       "usd": 17.33
+       "usd": 17.26
       },
       {
        "cc": "HU",
        "country": "Hungary",
-       "usd": 13.15
+       "usd": 13.14
       },
       {
        "cc": "NO",
        "country": "Norway",
-       "usd": 12.86
+       "usd": 12.91
       },
       {
        "cc": "GB",
@@ -600,7 +600,7 @@
       {
        "cc": "DK",
        "country": "Denmark",
-       "usd": 12.75
+       "usd": 12.74
       }
      ]
     }
@@ -621,9 +621,9 @@
     "stats": {
      "us": 18.49,
      "min": 2.89,
-     "max": 19.47,
+     "max": 19.45,
      "median": 9.99,
-     "spread": 6.74,
+     "spread": 6.73,
      "cheapest": [
       {
        "cc": "PK",
@@ -655,7 +655,7 @@
       {
        "cc": "CH",
        "country": "Switzerland",
-       "usd": 19.47
+       "usd": 19.45
       },
       {
        "cc": "US",
@@ -665,7 +665,7 @@
       {
        "cc": "DK",
        "country": "Denmark",
-       "usd": 18.48
+       "usd": 18.47
       },
       {
        "cc": "IS",
@@ -673,9 +673,9 @@
        "usd": 16.99
       },
       {
-       "cc": "UY",
-       "country": "Uruguay",
-       "usd": 14.99
+       "cc": "IL",
+       "country": "Israel",
+       "usd": 15.02
       }
      ]
     }
@@ -696,9 +696,9 @@
     "stats": {
      "us": 9.99,
      "min": 1.01,
-     "max": 10.25,
-     "median": 6.42,
-     "spread": 10.15,
+     "max": 10.24,
+     "median": 6.4,
+     "spread": 10.14,
      "cheapest": [
       {
        "cc": "PK",
@@ -730,7 +730,7 @@
       {
        "cc": "CH",
        "country": "Switzerland",
-       "usd": 10.25
+       "usd": 10.24
       },
       {
        "cc": "US",
@@ -740,17 +740,17 @@
       {
        "cc": "DE",
        "country": "Germany",
-       "usd": 9.63
+       "usd": 9.61
       },
       {
        "cc": "AT",
        "country": "Austria",
-       "usd": 9.63
+       "usd": 9.61
       },
       {
        "cc": "DK",
        "country": "Denmark",
-       "usd": 9.31
+       "usd": 9.3
       }
      ]
     }
@@ -760,25 +760,25 @@
    "app": "telegram",
    "name": "Telegram Premium",
    "category": "Social and chat",
-   "collected": "2026-12-12",
+   "collected": "2026-12-19",
    "sold_in": 173,
    "plans": 2,
    "headline": {
     "key": "telegram-premium",
     "name": "Telegram Premium",
     "period": "month",
-    "stores": 168,
+    "stores": 170,
     "stats": {
      "us": 4.99,
-     "min": 3.15,
-     "max": 6.71,
+     "min": 3.16,
+     "max": 6.7,
      "median": 4.99,
-     "spread": 2.13,
+     "spread": 2.12,
      "cheapest": [
       {
        "cc": "CL",
        "country": "Chile",
-       "usd": 3.15
+       "usd": 3.16
       },
       {
        "cc": "ID",
@@ -788,7 +788,7 @@
       {
        "cc": "PK",
        "country": "Pakistan",
-       "usd": 3.33
+       "usd": 3.32
       },
       {
        "cc": "PH",
@@ -805,27 +805,27 @@
       {
        "cc": "HU",
        "country": "Hungary",
-       "usd": 6.71
+       "usd": 6.7
       },
       {
        "cc": "DK",
        "country": "Denmark",
-       "usd": 6.45
+       "usd": 6.44
       },
       {
        "cc": "SI",
        "country": "Slovenia",
-       "usd": 6.42
+       "usd": 6.4
       },
       {
        "cc": "PT",
        "country": "Portugal",
-       "usd": 6.42
+       "usd": 6.4
       },
       {
        "cc": "IE",
        "country": "Ireland",
-       "usd": 6.42
+       "usd": 6.4
       }
      ]
     }
@@ -921,9 +921,9 @@
     "stats": {
      "us": 11.99,
      "min": 9.73,
-     "max": 17.33,
+     "max": 17.26,
      "median": 11.99,
-     "spread": 1.78,
+     "spread": 1.77,
      "cheapest": [
       {
        "cc": "TR",
@@ -933,34 +933,34 @@
       {
        "cc": "CA",
        "country": "Canada",
-       "usd": 10.38
+       "usd": 10.39
       },
       {
        "cc": "BR",
        "country": "Brazil",
-       "usd": 10.46
-      },
-      {
-       "cc": "NZ",
-       "country": "New Zealand",
-       "usd": 10.68
+       "usd": 10.56
       },
       {
        "cc": "ME",
        "country": "Montenegro",
-       "usd": 10.7
+       "usd": 10.68
+      },
+      {
+       "cc": "NZ",
+       "country": "New Zealand",
+       "usd": 10.71
       }
      ],
      "priciest": [
       {
        "cc": "CO",
        "country": "Colombia",
-       "usd": 17.33
+       "usd": 17.26
       },
       {
        "cc": "PL",
        "country": "Poland",
-       "usd": 16.85
+       "usd": 16.87
       },
       {
        "cc": "GB",
@@ -996,7 +996,7 @@
     "stats": {
      "us": 19.99,
      "min": 7.48,
-     "max": 36.11,
+     "max": 36.16,
      "median": 13.99,
      "spread": 4.83,
      "cheapest": [
@@ -1013,44 +1013,44 @@
       {
        "cc": "ID",
        "country": "Indonesia",
-       "usd": 7.8
+       "usd": 7.81
       },
       {
        "cc": "PK",
        "country": "Pakistan",
-       "usd": 7.96
+       "usd": 7.95
       },
       {
        "cc": "TH",
        "country": "Thailand",
-       "usd": 8.49
+       "usd": 8.45
       }
      ],
      "priciest": [
       {
        "cc": "PL",
        "country": "Poland",
-       "usd": 36.11
+       "usd": 36.16
       },
       {
        "cc": "HU",
        "country": "Hungary",
-       "usd": 35.13
+       "usd": 35.08
       },
       {
        "cc": "NO",
        "country": "Norway",
-       "usd": 34.79
+       "usd": 34.93
       },
       {
        "cc": "SE",
        "country": "Sweden",
-       "usd": 33.05
+       "usd": 33.11
       },
       {
        "cc": "DK",
        "country": "Denmark",
-       "usd": 32.81
+       "usd": 32.78
       }
      ]
     }
@@ -1071,7 +1071,7 @@
     "stats": {
      "us": 1.99,
      "min": 1.55,
-     "max": 2.58,
+     "max": 2.57,
      "median": 1.99,
      "spread": 1.66,
      "cheapest": [
@@ -1093,24 +1093,24 @@
       {
        "cc": "ID",
        "country": "Indonesia",
-       "usd": 1.73
+       "usd": 1.74
       },
       {
-       "cc": "BR",
-       "country": "Brazil",
-       "usd": 1.74
+       "cc": "EG",
+       "country": "Egypt",
+       "usd": 1.75
       }
      ],
      "priciest": [
       {
        "cc": "CZ",
        "country": "Czechia",
-       "usd": 2.58
+       "usd": 2.57
       },
       {
        "cc": "CO",
        "country": "Colombia",
-       "usd": 2.57
+       "usd": 2.56
       },
       {
        "cc": "IS",
@@ -1120,12 +1120,12 @@
       {
        "cc": "DK",
        "country": "Denmark",
-       "usd": 2.44
+       "usd": 2.43
       },
       {
        "cc": "NO",
        "country": "Norway",
-       "usd": 2.39
+       "usd": 2.4
       }
      ]
     }
@@ -1211,8 +1211,8 @@
    "region": "Europe & Central Asia",
    "income": "High income",
    "currency": null,
-   "apps": 14,
-   "median_vs_us_pct": 17.9
+   "apps": 13,
+   "median_vs_us_pct": 17.6
   },
   {
    "cc": "AU",
@@ -1221,7 +1221,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": -3.5
+   "median_vs_us_pct": -3.0
   },
   {
    "cc": "AZ",
@@ -1239,7 +1239,7 @@
    "income": "Upper middle income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 11.7
+   "median_vs_us_pct": 11.4
   },
   {
    "cc": "BB",
@@ -1257,7 +1257,7 @@
    "income": "High income",
    "currency": null,
    "apps": 13,
-   "median_vs_us_pct": 17.9
+   "median_vs_us_pct": 17.6
   },
   {
    "cc": "BF",
@@ -1275,7 +1275,7 @@
    "income": "High income",
    "currency": null,
    "apps": 13,
-   "median_vs_us_pct": 7.2
+   "median_vs_us_pct": 7.0
   },
   {
    "cc": "BH",
@@ -1329,7 +1329,7 @@
    "income": "Upper middle income",
    "currency": null,
    "apps": 13,
-   "median_vs_us_pct": -12.8
+   "median_vs_us_pct": -11.9
   },
   {
    "cc": "BS",
@@ -1410,7 +1410,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 15.2
+   "median_vs_us_pct": 15.1
   },
   {
    "cc": "CI",
@@ -1428,7 +1428,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 6.0
+   "median_vs_us_pct": 6.1
   },
   {
    "cc": "CM",
@@ -1455,7 +1455,7 @@
    "income": "Upper middle income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 27.1
+   "median_vs_us_pct": 26.7
   },
   {
    "cc": "CR",
@@ -1482,7 +1482,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 17.9
+   "median_vs_us_pct": 17.6
   },
   {
    "cc": "CZ",
@@ -1490,8 +1490,8 @@
    "region": "Europe & Central Asia",
    "income": "High income",
    "currency": null,
-   "apps": 13,
-   "median_vs_us_pct": 9.2
+   "apps": 14,
+   "median_vs_us_pct": 12.6
   },
   {
    "cc": "DE",
@@ -1500,7 +1500,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 17.9
+   "median_vs_us_pct": 17.6
   },
   {
    "cc": "DK",
@@ -1509,7 +1509,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 23.0
+   "median_vs_us_pct": 22.6
   },
   {
    "cc": "DM",
@@ -1554,7 +1554,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 17.9
+   "median_vs_us_pct": 17.6
   },
   {
    "cc": "EG",
@@ -1572,7 +1572,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 17.9
+   "median_vs_us_pct": 17.6
   },
   {
    "cc": "FI",
@@ -1581,7 +1581,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 20.5
+   "median_vs_us_pct": 20.3
   },
   {
    "cc": "FJ",
@@ -1608,7 +1608,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 17.9
+   "median_vs_us_pct": 17.6
   },
   {
    "cc": "GA",
@@ -1671,7 +1671,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 20.5
+   "median_vs_us_pct": 20.3
   },
   {
    "cc": "GT",
@@ -1688,7 +1688,7 @@
    "region": "Sub-Saharan Africa",
    "income": "Low income",
    "currency": null,
-   "apps": 10,
+   "apps": 11,
    "median_vs_us_pct": 0.0
   },
   {
@@ -1725,7 +1725,7 @@
    "income": "High income",
    "currency": null,
    "apps": 13,
-   "median_vs_us_pct": 23.2
+   "median_vs_us_pct": 23.0
   },
   {
    "cc": "HU",
@@ -1734,7 +1734,7 @@
    "income": "High income",
    "currency": null,
    "apps": 13,
-   "median_vs_us_pct": 31.6
+   "median_vs_us_pct": 31.5
   },
   {
    "cc": "ID",
@@ -1743,7 +1743,7 @@
    "income": "Upper middle income",
    "currency": null,
    "apps": 13,
-   "median_vs_us_pct": -10.0
+   "median_vs_us_pct": -9.9
   },
   {
    "cc": "IE",
@@ -1752,7 +1752,7 @@
    "income": "High income",
    "currency": null,
    "apps": 13,
-   "median_vs_us_pct": 17.9
+   "median_vs_us_pct": 17.6
   },
   {
    "cc": "IL",
@@ -1761,7 +1761,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 2.1
+   "median_vs_us_pct": 2.8
   },
   {
    "cc": "IN",
@@ -1770,7 +1770,7 @@
    "income": "Lower middle income",
    "currency": null,
    "apps": 12,
-   "median_vs_us_pct": 8.2
+   "median_vs_us_pct": 8.1
   },
   {
    "cc": "IQ",
@@ -1797,7 +1797,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 17.9
+   "median_vs_us_pct": 17.6
   },
   {
    "cc": "JM",
@@ -1824,7 +1824,7 @@
    "income": "High income",
    "currency": null,
    "apps": 13,
-   "median_vs_us_pct": -7.1
+   "median_vs_us_pct": -7.2
   },
   {
    "cc": "KE",
@@ -1950,7 +1950,7 @@
    "income": "High income",
    "currency": null,
    "apps": 13,
-   "median_vs_us_pct": 17.9
+   "median_vs_us_pct": 17.6
   },
   {
    "cc": "LU",
@@ -1959,7 +1959,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 17.0
+   "median_vs_us_pct": 16.7
   },
   {
    "cc": "LV",
@@ -1968,7 +1968,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 17.9
+   "median_vs_us_pct": 17.6
   },
   {
    "cc": "LY",
@@ -2004,7 +2004,7 @@
    "income": "Upper middle income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 7.0
+   "median_vs_us_pct": 6.9
   },
   {
    "cc": "MG",
@@ -2075,7 +2075,7 @@
    "region": null,
    "income": null,
    "currency": null,
-   "apps": 7,
+   "apps": 6,
    "median_vs_us_pct": 0.0
   },
   {
@@ -2085,7 +2085,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 17.9
+   "median_vs_us_pct": 17.6
   },
   {
    "cc": "MU",
@@ -2121,7 +2121,7 @@
    "income": "Upper middle income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": -0.4
+   "median_vs_us_pct": -1.1
   },
   {
    "cc": "MY",
@@ -2130,7 +2130,7 @@
    "income": "Upper middle income",
    "currency": null,
    "apps": 13,
-   "median_vs_us_pct": 17.1
+   "median_vs_us_pct": 17.0
   },
   {
    "cc": "MZ",
@@ -2157,7 +2157,7 @@
    "income": "Lower middle income",
    "currency": null,
    "apps": 13,
-   "median_vs_us_pct": 7.9
+   "median_vs_us_pct": 7.6
   },
   {
    "cc": "NI",
@@ -2175,7 +2175,7 @@
    "income": "High income",
    "currency": null,
    "apps": 13,
-   "median_vs_us_pct": 17.9
+   "median_vs_us_pct": 17.6
   },
   {
    "cc": "NO",
@@ -2184,7 +2184,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 24.1
+   "median_vs_us_pct": 24.6
   },
   {
    "cc": "NP",
@@ -2211,7 +2211,7 @@
    "income": "High income",
    "currency": null,
    "apps": 13,
-   "median_vs_us_pct": -1.2
+   "median_vs_us_pct": -0.9
   },
   {
    "cc": "OM",
@@ -2238,7 +2238,7 @@
    "income": "Upper middle income",
    "currency": null,
    "apps": 12,
-   "median_vs_us_pct": 8.3
+   "median_vs_us_pct": 8.2
   },
   {
    "cc": "PG",
@@ -2256,7 +2256,7 @@
    "income": "Upper middle income",
    "currency": null,
    "apps": 12,
-   "median_vs_us_pct": -16.0
+   "median_vs_us_pct": -15.9
   },
   {
    "cc": "PK",
@@ -2265,7 +2265,7 @@
    "income": "Lower middle income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": -8.7
+   "median_vs_us_pct": -8.8
   },
   {
    "cc": "PL",
@@ -2274,7 +2274,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 20.4
+   "median_vs_us_pct": 20.6
   },
   {
    "cc": "PT",
@@ -2283,7 +2283,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 17.9
+   "median_vs_us_pct": 17.6
   },
   {
    "cc": "PW",
@@ -2328,7 +2328,7 @@
    "income": "Upper middle income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 17.0
+   "median_vs_us_pct": 16.7
   },
   {
    "cc": "RU",
@@ -2337,7 +2337,7 @@
    "income": "High income",
    "currency": null,
    "apps": 6,
-   "median_vs_us_pct": 5.3
+   "median_vs_us_pct": 5.4
   },
   {
    "cc": "RW",
@@ -2382,7 +2382,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 17.9
+   "median_vs_us_pct": 18.1
   },
   {
    "cc": "SG",
@@ -2391,7 +2391,7 @@
    "income": "High income",
    "currency": null,
    "apps": 13,
-   "median_vs_us_pct": 15.1
+   "median_vs_us_pct": 15.0
   },
   {
    "cc": "SI",
@@ -2400,7 +2400,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 17.9
+   "median_vs_us_pct": 17.6
   },
   {
    "cc": "SK",
@@ -2409,7 +2409,7 @@
    "income": "High income",
    "currency": null,
    "apps": 14,
-   "median_vs_us_pct": 17.9
+   "median_vs_us_pct": 17.6
   },
   {
    "cc": "SL",
@@ -2490,7 +2490,7 @@
    "income": "Upper middle income",
    "currency": null,
    "apps": 13,
-   "median_vs_us_pct": 2.6
+   "median_vs_us_pct": 2.2
   },
   {
    "cc": "TJ",
@@ -2553,7 +2553,7 @@
    "income": null,
    "currency": null,
    "apps": 13,
-   "median_vs_us_pct": -1.2
+   "median_vs_us_pct": -1.3
   },
   {
    "cc": "TZ",
@@ -2562,7 +2562,7 @@
    "income": "Lower middle income",
    "currency": null,
    "apps": 13,
-   "median_vs_us_pct": -7.2
+   "median_vs_us_pct": -7.3
   },
   {
    "cc": "UA",
@@ -2643,7 +2643,7 @@
    "income": "Upper middle income",
    "currency": null,
    "apps": 12,
-   "median_vs_us_pct": -4.3
+   "median_vs_us_pct": -4.2
   },
   {
    "cc": "VU",
@@ -2661,7 +2661,7 @@
    "income": "Upper middle income",
    "currency": null,
    "apps": 11,
-   "median_vs_us_pct": 17.9
+   "median_vs_us_pct": 17.6
   },
   {
    "cc": "YE",
@@ -2679,7 +2679,7 @@
    "income": "Upper middle income",
    "currency": null,
    "apps": 13,
-   "median_vs_us_pct": 13.1
+   "median_vs_us_pct": 12.7
   },
   {
    "cc": "ZM",
@@ -2700,7 +2700,7 @@
    "median_vs_us_pct": 15.0
   }
  ],
- "changes_logged": 5,
+ "changes_logged": 6,
  "held_back": [
   {
    "app": "youtube",
@@ -2763,8 +2763,8 @@
    "name": "Duolingo",
    "category": "Learning and work",
    "main_plan": "super-duolingo",
-   "muddled_share": 0.99,
-   "why": "Its main plan shows several different prices in the same country in 99% of stores, so no single price can be given."
+   "muddled_share": 0.98,
+   "why": "Its main plan shows several different prices in the same country in 98% of stores, so no single price can be given."
   },
   {
    "app": "canva",
@@ -2803,8 +2803,8 @@
    "name": "NordVPN",
    "category": "Privacy and storage",
    "main_plan": "nordvpn",
-   "muddled_share": 0.85,
-   "why": "Its main plan shows several different prices in the same country in 85% of stores, so no single price can be given."
+   "muddled_share": 0.77,
+   "why": "Its main plan shows several different prices in the same country in 77% of stores, so no single price can be given."
   },
   {
    "app": "expressvpn",
