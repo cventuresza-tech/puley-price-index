@@ -1119,3 +1119,8 @@ date,app,plan,period,cc,country,currency,old_price,new_price,change_pct
 2026-12-22,gemini,Google AI Plus (2 TB),month,MK,North Macedonia,USD,9.99,99.99,900.9
 2026-12-22,gemini,Google AI Plus (2 TB),month,MV,Maldives,USD,9.99,99.99,900.9
 2026-12-22,gemini,200 GB,month,MV,Maldives,USD,2.99,29.99,903.0
+2026-12-23,gemini,Google AI Plus (2 TB),month,AR,Argentina,USD,99.99,9.99,-90.0
+2026-12-23,gemini,Google AI Plus (2 TB),month,MK,North Macedonia,USD,99.99,9.99,-90.0
+2026-12-23,gemini,Google AI Plus (2 TB),month,MV,Maldives,USD,99.99,9.99,-90.0
+2026-12-23,gemini,200 GB,month,MV,Maldives,USD,29.99,2.99,-90.0
+2026-12-23,gemini,200 GB,month,IS,Iceland,USD,3.09,30.99,902.9
