@@ -1139,3 +1139,11 @@ date,app,plan,period,cc,country,currency,old_price,new_price,change_pct
 2026-12-25,gemini,200 GB,month,HN,Honduras,USD,2.99,29.99,903.0
 2026-12-25,gemini,200 GB,month,PW,Palau,USD,2.99,29.99,903.0
 2026-12-25,gemini,200 GB,month,NG,Nigeria,NGN,4400.0,44000.0,900.0
+2026-12-26,gemini,Google AI Plus (2 TB),month,CL,Chile,CLP,89900.0,8990.0,-90.0
+2026-12-26,gemini,Google AI Plus (2 TB),month,HN,Honduras,USD,99.99,9.99,-90.0
+2026-12-26,gemini,Google AI Plus (2 TB),month,ZA,South Africa,ZAR,184.99,1849.99,900.0
+2026-12-26,gemini,200 GB,month,CL,Chile,CLP,26900.0,2690.0,-90.0
+2026-12-26,gemini,200 GB,month,HN,Honduras,USD,29.99,2.99,-90.0
+2026-12-26,gemini,200 GB,month,PW,Palau,USD,29.99,2.99,-90.0
+2026-12-26,gemini,200 GB,month,NG,Nigeria,NGN,44000.0,4400.0,-90.0
+2026-12-26,gemini,200 GB,month,UG,Uganda,USD,2.99,29.99,903.0
