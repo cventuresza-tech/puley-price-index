@@ -1157,3 +1157,8 @@ date,app,plan,period,cc,country,currency,old_price,new_price,change_pct
 2026-12-28,gemini,Google AI Plus (2 TB),month,KW,Kuwait,USD,9.99,99.99,900.9
 2026-12-28,gemini,200 GB,month,DO,Dominican Republic,USD,29.99,2.99,-90.0
 2026-12-28,google-one,Google AI Pro (5 TB),month,SL,Sierra Leone,USD,199.99,19.99,-90.0
+2026-12-29,gemini,Google AI Plus (2 TB),month,KW,Kuwait,USD,99.99,9.99,-90.0
+2026-12-29,gemini,Google AI Plus (2 TB),month,AO,Angola,USD,9.99,99.99,900.9
+2026-12-29,gemini,Google AI Plus (2 TB),month,ZM,Zambia,USD,9.99,99.99,900.9
+2026-12-29,gemini,Google AI Plus (2 TB),month,FI,Finland,EUR,9.99,98.99,890.9
+2026-12-29,gemini,Google AI Plus (2 TB),month,BA,Bosnia and Herzegovina,EUR,9.99,99.99,900.9
