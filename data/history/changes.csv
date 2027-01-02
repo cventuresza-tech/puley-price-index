@@ -1185,3 +1185,9 @@ date,app,plan,period,cc,country,currency,old_price,new_price,change_pct
 2027-01-01,gemini,Google AI Plus (2 TB),month,ES,Spain,EUR,9.99,99.99,900.9
 2027-01-01,gemini,200 GB,month,MY,Malaysia,MYR,119.9,11.9,-90.1
 2027-01-01,gemini,200 GB,month,TH,Thailand,THB,989.0,99.0,-90.0
+2027-01-02,gemini,Google AI Plus (2 TB),month,GB,United Kingdom,GBP,79.99,7.99,-90.0
+2027-01-02,gemini,Google AI Plus (2 TB),month,ES,Spain,EUR,99.99,9.99,-90.0
+2027-01-02,gemini,Google AI Plus (2 TB),month,IQ,Iraq,USD,9.99,99.99,900.9
+2027-01-02,gemini,Google AI Plus (2 TB),month,ML,Mali,USD,9.99,99.99,900.9
+2027-01-02,gemini,Google AI Plus (2 TB),month,DE,Germany,EUR,9.99,99.99,900.9
+2027-01-02,gemini,200 GB,month,ML,Mali,USD,2.99,29.99,903.0
